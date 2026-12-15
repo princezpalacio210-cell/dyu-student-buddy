@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DYU Student Buddy — Don't Miss It, your smart campus companion prototype.">
+  <title>DYU Student Buddy | Don't Miss It</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">DYU</span><span>Student Buddy<small>DON'T MISS IT</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#home" class="active">Home</a><a href="#assistant">AI Buddy</a><a href="#campus">Campus</a>
+    <a href="#academics">Academics</a><a href="#life">Campus Life</a><a href="#services">Services</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">MY AI SMART CAMPUS · CONCEPT PROTOTYPE</p>
+    <h1>Campus life,<br><span>made easier.</span></h1>
+    <p class="lead">One friendly place to find campus information, understand important notices, plan your semester, and stay in the loop.</p>
+    <div class="hero-actions"><a class="button primary" href="#assistant">Chat with AI Buddy</a><a class="button secondary" href="#campus">Explore campus</a></div>
+    <p class="demo-note">Student-focused concept for Da Yeh University (DYU)</p>
+  </div>
+  <div class="hero-card">
+    <div class="card-head"><span>YOUR CAMPUS SNAPSHOT</span><span class="live-dot">● DEMO</span></div>
+    <div class="welcome">Hello, DYU student! 👋</div>
+    <p class="muted">Here are a few things to check today.</p>
+    <div class="snapshot"><div class="snapshot-icon">📅</div><div><b>Campus calendar</b><small>Check upcoming dates and events</small></div><span>›</span></div>
+    <div class="snapshot"><div class="snapshot-icon">📍</div><div><b>Find a place</b><small>Look up sample campus locations</small></div><span>›</span></div>
+    <div class="snapshot"><div class="snapshot-icon">🤖</div><div><b>Ask AI Buddy</b><small>Get help finding information</small></div><span>›</span></div>
+    <div class="notice"><b>Prototype notice</b><br>All displayed information is illustrative sample content, not official university data.</div>
+  </div>
+</section>
+
+<section class="section" id="assistant">
+  <div class="section-title"><p class="eyebrow">YOUR HELPFUL CAMPUS COMPANION</p><h2>Meet AI Buddy</h2><p>Ask a question in everyday language. The demo assistant can guide you to the right section and explain common campus topics.</p></div>
+  <div class="chat-wrap">
+    <div class="chat-head"><div class="bot-avatar">🤖</div><div><b>DYU AI Buddy</b><small>Prototype assistant · sample responses</small></div><span class="status">● Ready</span></div>
+    <div class="chat-messages" id="messages"><div class="bubble bot">Hi! I'm your DYU Student Buddy. What would you like help with? Try asking about the campus map, calendar, cafeteria, bus information, or student documents.</div></div>
+    <div class="quick-questions"><button data-q="Where can I find my classroom?">Find a classroom</button><button data-q="What documents might I need?">Student documents</button><button data-q="Where can I see the cafeteria menu?">Cafeteria menu</button></div>
+    <form id="chatForm" class="chat-form"><input id="chatInput" autocomplete="off" placeholder="Type your question..." aria-label="Your question"><button class="button primary" type="submit">Send ↗</button></form>
+    <p class="fine-print">This is a rule-based demonstration, not a live generative AI service. Verify important information with DYU offices.</p>
+  </div>
+</section>
+
+<section class="section tinted" id="campus">
+  <div class="section-title"><p class="eyebrow">FIND YOUR WAY</p><h2>Campus information</h2><p>Search example campus places and services from one simple directory.</p></div>
+  <div class="searchbar"><span>⌕</span><input id="campusSearch" placeholder="Search places, e.g. library, office, classroom"><button id="clearSearch">Clear</button></div>
+  <div class="feature-grid" id="directory">
+    <article class="feature-card" data-search="management building 管理大樓 office"><div class="feature-icon">🏢</div><h3>Management Building</h3><p>DYU campus building reference · 管理大樓</p><span class="tag">Building</span></article>
+    <article class="feature-card" data-search="engineering building 工學大樓 classroom"><div class="feature-icon">🏫</div><h3>Engineering Building</h3><p>DYU campus building reference · 工學大樓</p><span class="tag">Building</span></article>
+    <article class="feature-card" data-search="library 圖書館 study books"><div class="feature-icon">📚</div><h3>Library</h3><p>Study space and learning resources · 圖書館</p><span class="tag">Study</span></article>
+    <article class="feature-card" data-search="administration building 行政大樓 office"><div class="feature-icon">🧑‍💼</div><h3>Administration Building</h3><p>DYU campus building reference · 行政大樓</p><span class="tag">Building</span></article>
+    <article class="feature-card" data-search="student restaurant 1f cafeteria food menu"><div class="feature-icon">🍱</div><h3>Student Restaurant 1F</h3><p>Campus dining location reference.</p><span class="tag">Campus life</span></article>
+    <article class="feature-card" data-search="shan-jiao road food street food cafeteria"><div class="feature-icon">🍜</div><h3>Shan-jiao Road Food Street</h3><p>Nearby food-area reference from the project notes.</p><span class="tag">Food area</span></article>
+    <article class="feature-card" data-search="dyu yuanlin station shuttle bus 6914 thsr changhua transport"><div class="feature-icon">🚌</div><h3>Transportation</h3><p>DYU–Yuanlin Station Shuttle · Changhua Bus 6914 · THSR Changhua Shuttle</p><span class="tag">Transport</span></article>
+  </div>
+  <p id="noResults" class="muted hidden">No matching sample locations. Try another keyword.</p>
+</section>
+
+<section class="section" id="academics">
+  <div class="section-title"><p class="eyebrow">STAY ON TRACK</p><h2>Academic planner</h2><p>A single place to organize academic questions and plan what to check before the next semester.</p></div>
+  <div class="two-col">
+    <div class="panel"><h3>Semester checklist</h3>
+      <label class="check"><input type="checkbox"> Review course offerings</label>
+      <label class="check"><input type="checkbox"> Confirm prerequisites</label>
+      <label class="check"><input type="checkbox"> Check registration dates</label>
+      <label class="check"><input type="checkbox"> Review tuition and payment notices</label>
+      <label class="check"><input type="checkbox"> Save your timetable and room details</label>
+      <p class="fine-print">Checklist items are general planning prompts. Confirm your actual requirements with the university.</p>
+    </div>
+    <div class="panel highlight-panel"><div class="feature-icon">🗂️</div><h3>Understand important notices</h3><p>Students may receive information across different channels and in different languages. Student Buddy is designed to help organize key dates, unfamiliar terms, procedures, and next steps.</p><a href="#assistant" class="text-link">Ask AI Buddy →</a></div>
+  </div>
+</section>
+
+<section class="section tinted" id="life">
+  <div class="section-title"><p class="eyebrow">BE PART OF CAMPUS</p><h2>Campus life at a glance</h2><p>Explore sample calendar entries, food information, and transportation guidance.</p></div>
+  <div class="three-col">
+    <div class="panel"><div class="feature-icon">🗓️</div><h3>Calendar & events</h3><div class="event"><b>Academic dates</b><small>Check official university announcements.</small></div><div class="event"><b>Campus activities</b><small>Discover student events and activities.</small></div><div class="event"><b>Holiday notices</b><small>Confirm class suspensions through official channels.</small></div></div>
+    <div class="panel"><div class="feature-icon">🍜</div><h3>Campus food locations</h3><div class="menu-row"><span>Student Restaurant 1F</span><b>DYU</b></div><div class="menu-row"><span>Shan-jiao Road Food Street</span><b>Nearby</b></div><p class="fine-print">Location names are included as project references. Current vendors, dishes, and prices are not connected or verified.</p></div>
+    <div class="panel"><div class="feature-icon">🚌</div><h3>Bus & transport</h3><div class="event"><b>DYU–Yuanlin Station Shuttle</b><small>Route name reference · confirm timetable and stops officially.</small></div><div class="event"><b>Changhua Bus 6914</b><small>Bus service reference · confirm current route and operating hours.</small></div><div class="event"><b>THSR Changhua Shuttle</b><small>Shuttle reference · confirm current service information.</small></div><p class="fine-print">No live GPS, timetable, or arrival data is connected in this prototype.</p></div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="section-title"><p class="eyebrow">LESS CONFUSION, MORE CONFIDENCE</p><h2>Student services guide</h2><p>Quick access to common information students may need during their university journey.</p></div>
+  <div class="service-list">
+    <div><span>📄</span><section><b>Document requirements</b><p>View a checklist of documents to confirm for enrollment, registration, or ARC-related processes.</p></section></div>
+    <div><span>💳</span><section><b>Tuition & payment information</b><p>Find where to check balances, payment deadlines, and official payment instructions.</p></section></div>
+    <div><span>👩‍🏫</span><section><b>Professor & office information</b><p>Find contact channels, office locations, and published consultation information.</p></section></div>
+  </div>
+  <div class="notice wide-notice"><b>Privacy and accuracy:</b> A real deployment would require university authorization, secure authentication, privacy safeguards, and verified data integrations. This demo does not access student records or personal information.</div>
+</section>
+</main>
+<footer><div class="brand"><span class="brand-mark">DYU</span><span>Student Buddy<small>DON'T MISS IT</small></span></div><p>Concept prototype for the My AI Smart Campus Innovative Application Competition.</p><small>Independent student concept · Not an official DYU system</small></footer>
+<script src="app.js"></script>
+</body></html>
